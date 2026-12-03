@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{004E07DA-255E-48F7-A317-36E60E3CBEA1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Project</RootNamespace>
+    <AssemblyName>Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccountRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AccountRecords.Designer.cs">
+      <DependentUpon>AccountRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin.Designer.cs">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarImagesRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarImagesRecords.Designer.cs">
+      <DependentUpon>CarImagesRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarRecords.Designer.cs">
+      <DependentUpon>CarRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CreateAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateAccount.Designer.cs">
+      <DependentUpon>CreateAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CreateAccount2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateAccount2.Designer.cs">
+      <DependentUpon>CreateAccount2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CreateAccount3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CreateAccount3.Designer.cs">
+      <DependentUpon>CreateAccount3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer.Designer.cs">
+      <DependentUpon>Customer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerRecords.Designer.cs">
+      <DependentUpon>CustomerRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee.Designer.cs">
+      <DependentUpon>Employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cars.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cars.Designer.cs">
+      <DependentUpon>Cars.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeeRecords.Designer.cs">
+      <DependentUpon>EmployeeRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Feedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feedback.Designer.cs">
+      <DependentUpon>Feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FeedbackRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FeedbackRecords.Designer.cs">
+      <DependentUpon>FeedbackRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogIn.Designer.cs">
+      <DependentUpon>LogIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogInRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInRecords.Designer.cs">
+      <DependentUpon>LogInRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrderRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OrderRecords.Designer.cs">
+      <DependentUpon>OrderRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentRecords.Designer.cs">
+      <DependentUpon>PaymentRecords.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payments.Designer.cs">
+      <DependentUpon>Payments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UserRecords.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserRecords.Designer.cs">
+      <DependentUpon>UserRecords.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AccountRecords.resx">
+      <DependentUpon>AccountRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin.resx">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarImagesRecords.resx">
+      <DependentUpon>CarImagesRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarRecords.resx">
+      <DependentUpon>CarRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cars.resx">
+      <DependentUpon>Cars.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CreateAccount.resx">
+      <DependentUpon>CreateAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CreateAccount2.resx">
+      <DependentUpon>CreateAccount2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CreateAccount3.resx">
+      <DependentUpon>CreateAccount3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer.resx">
+      <DependentUpon>Customer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerRecords.resx">
+      <DependentUpon>CustomerRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee.resx">
+      <DependentUpon>Employee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeRecords.resx">
+      <DependentUpon>EmployeeRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feedback.resx">
+      <DependentUpon>Feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FeedbackRecords.resx">
+      <DependentUpon>FeedbackRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogIn.resx">
+      <DependentUpon>LogIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInRecords.resx">
+      <DependentUpon>LogInRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OrderRecords.resx">
+      <DependentUpon>OrderRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentRecords.resx">
+      <DependentUpon>PaymentRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payments.resx">
+      <DependentUpon>Payments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserRecords.resx">
+      <DependentUpon>UserRecords.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Inside LOGO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WELCOME.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Form LOGO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Create Account.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Your paragraph text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profileIcon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled design.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled design 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Feedback.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Thank1.png" />
+    <None Include="Resources\Thank.png" />
+    <None Include="Resources\Cars.png" />
+    <None Include="Resources\Mclaren 750s 1.png" />
+    <None Include="Resources\Mclaren 750s.png" />
+    <None Include="Resources\Mclaren 750s 2.png" />
+    <None Include="Resources\Mclaren 750s 3.png" />
+    <None Include="Resources\Mclaren 750s 4.png" />
+    <None Include="Resources\Mclaren 750s 5.png" />
+    <None Include="Resources\background.jpg" />
+    <None Include="Resources\carsbg.png" />
+    <None Include="Resources\carsbg 2.png" />
+    <None Include="Resources\background1.jpg" />
+    <None Include="Resources\background 2.jpg" />
+    <None Include="Resources\make payment.png" />
+    <None Include="Resources\edit_logo.jpg" />
+    <None Include="Resources\edit_logo1.jpg" />
+    <None Include="Resources\edit_logo-removebg-preview.png" />
+    <Content Include="Resources\star_empty.png" />
+    <None Include="Resources\we need 2.png" />
+    <None Include="Resources\star_filled.png" />
+    <None Include="Resources\we need.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
